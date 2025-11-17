@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/7f73b3338b.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css"
+        integrity="sha512-OQDNdI5rpnZ0BRhhJc+btbbtnxaj+LdQFeh0V9/igiEPDiWE2fG+ZsXl0JEH+bjXKPJ3zcXqNyP4/F/NegVdZg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- <link rel="stylesheet" href="hackathonhome.css"> -->
+
+</head>
+    <style>
+        .top{
+    background-color: #131921;
+    padding: 1vw;
+    display: flex;
+    /* position: fixed; */
+}
+.logo{
+    border-radius: 50%;
+    width: 4vw;
+    height: 9vh;
+    margin-top: 1vh;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.name{
+    color: white;
+    font-size: 40px;
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 2.5vh;
+    margin-left: 1vw;
+}
+.searchbar{
+    margin-left: 3vw;
+    padding: 2vh;
+    height: 4vh;
+    margin-top: 2vh;
+    outline: none;
+    padding-left: 5vw;
+    width: 40vw;
+    border-radius: 10px;
+    font-size: 20px;
+}
+.searchbar::placeholder{
+    font-size: 20px;
+}
+.searchbar:focus{
+    border: 1px solid blue;
+}
+.searchicon{
+    color: grey;
+    font-size: x-large;
+    position: relative;
+    top: 2.3vh;
+    right: 46vw;
+    background-color: #FAECE5;
+    border: 1px solid #FAECE5;
+    padding: 2vh;
+    height: 3.6vh;
+    border-radius: 7px;
+}
+.help{
+    font-size: larger;
+    color: white;
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-decoration: none;
+    margin-top: 4vh;
+    /* margin-left: 1vw; */
+}
+.help:hover{
+    text-decoration: underline;
+    /* margin-top: 2vh; */
+}
+.help1{
+    font-size: larger;
+    color: white;
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-decoration: none;
+    margin-top: 4vh;
+    padding-left: 0.8vw;
+    margin-left: 0.8vw;
+    border-left: 1px solid white;
+    height: 4vh;
+}
+.help1:hover{
+    text-decoration: underline;
+}
+.bottomleft{
+    background-color: #232F3E;
+    width: 2.5vw;
+    padding: 1vw;
+    height: 80.4vh;
+    /* position: fixed; */
+}
+.icon{
+    color: white;
+    font-size: x-large;
+    text-decoration: none;
+}
+.home{
+    display: flex;
+}
+.desc{
+    visibility: hidden;
+    /* border: 1px solid #232F3E; */
+    position: relative;
+    left: 1.85vw;
+    bottom: 2.3vh;
+    padding: 2vh;
+    background-color: #232F3E;
+    opacity: 0;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.home:hover .desc{
+    visibility: visible;
+    opacity: 1;
+}
+.text{
+    color: white;
+    font-size: x-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* text-decoration: none; */
+
+    /* margin-left: 1.5vw; */
+}
+.bottom{
+    display: flex;
+}
+.bottomright{
+    background-color: #F2F4F7;
+    padding: 1vw;
+    width: 100vw;
+    /* display: flex; */
+    /* flex-direction: column; */
+    /* align-items: center; */
+    /* justify-content: center; */
+    
+}
+.maintext{
+    font-size: 50px;
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* color: #67A7CD; */
+}
+.main{
+    font-size: xx-large;
+    color: grey;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    margin-left: 30vw;
+    margin-top: 5vh;
+
+}
+.photo{
+    margin-left: 40vw;
+    margin-top: 2vh;
+    width: 20vw;
+    height: 40vh;
+}
+.top1{
+    background-color: #F2F4F7;
+    display: flex;
+    justify-content: space-between;
+}
+.moreicon{
+    font-size: xx-large;
+    margin-top: 2vh;
+    margin-right: 2vw;
+    padding: 1vh;
+    border-radius: 50%;
+}
+.moreicon:hover{
+    background-color: #D8DADF;
+}
+.mid{
+    display: flex;
+    background-color: #F2F4F7;
+}
+.name1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 2vh;
+    font-size: x-large;
+    margin-left: 1vw;
+}
+.location{
+    padding: 1vh;
+    border-radius: 10px;
+    background-color: #D8DADF;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 1vh;
+    font-size: x-large;
+    margin-left: 1vw;
+    padding-right: 2.5vw;
+}
+.locateicon{
+    font-size: x-large;
+    position: relative;
+    top: 2vh;
+    right: 2vw;
+}
+.continue{
+    padding: 1vh;
+    border-radius: 10px;
+    background-color: #0866FF;
+    border: 1px solid #0866FF;
+    margin-left: 42vw;
+    margin-top: 3vh;
+}
+.shopping{
+    color: white;
+    font-size: x-large;
+    font-weight: bolder;
+    text-decoration: none;
+    /* margin-left: 50vw; */
+}
+    </style>
+<body>
+    <div class="top">
+        <img class="logo" src="Screenshot 2024-09-04 135803.png" alt="">
+        <p class="name">QuickMart</p>
+        <input class="searchbar" type="text" placeholder="Search in QuickMart">
+        <i class="ri-search-line searchicon "></i>
+        <a href="" class="help">Help & Support</a>
+        <a href="" class="help1">Best Sellers</a>
+    </div>
+    <div class="bottom">
+        <div class="bottomleft">
+            <div class="home">
+                <a href="hackathonhome.html"><i class="ri-home-2-fill icon"></i></a>
+
+                <div class="desc">
+                    <p class="text">Home</p>
+                </div>
+            </div>
+            <div class="home">
+                <a href="hackathonpurchse.html"><i class="ri-money-rupee-circle-fill icon"></i></a>
+                
+                <div class="desc">
+                    <p style="width: 10vw;" class="text">Your Purchases</p>
+                </div>
+            </div>
+            <div class="home">
+                <a href="hackathoncart.html"><i class="ri-shopping-cart-fill icon"></i></a>
+
+                <div class="desc">
+                    <p style="width: 8vw;" class="text">Your Cart</p>
+                </div>
+            </div>
+            <div class="home">
+                <a href="hackathonorders.html"><i class="ri-archive-fill icon"></i></a>
+                
+                <div class="desc">
+                    <p style="width: 9vw;" class="text">Your Orders</p>
+                </div>
+            </div>
+            <div class="home">
+                <a href="hackathonprofile.html"><i class="ri-user-fill icon"></i></a>
+                
+                <div class="desc">
+                    <p style="width: 8vw;" class="text">Your Profile</p>
+                </div>
+            </div>
+            <div class="home">
+                <a href="hackathonrefund.html"> <i class="fa-solid fa-right-left icon"></i></a>
+                
+                <div class="desc">
+                    <p style="width: 12.5vw;" class="text">Returns & Refunds</p>
+                </div>
+            </div>
+            <div class="home">
+                <a href="hackathonsales.html"><i class="ri-fire-fill icon"></i></a>
+
+                <div class="desc">
+                    <p style="width: 13vw;" class="text">Sales & Offers</p>
+                </div>
+            </div>
+
+        </div>
+        <div class="bottomright">
+            <div class="top1">
+                <p class="maintext">Your Cart (0)</p>
+                <i class="ri-more-2-line moreicon"></i>
+            </div>
+            <div class="mid">
+                <p class="name1">Satyam Pathak</p>
+                <p class="location">Balkot, Bhaktapur</p>
+                <i class="ri-map-pin-line locateicon"></i>
+            </div>
+            <p class="main">Your QuickMart Cart is empty right now.</p>
+            <img src="download.png" alt="" class="photo">
+            <button class="continue"><a class="shopping" href="hackathonhome.html">Continue Shopping</a></button>
+           
+            
+        </div>
+    </div>
+</body>
+
+</html>

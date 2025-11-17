@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <script src="https://kit.fontawesome.com/7f73b3338b.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css"
+        integrity="sha512-OQDNdI5rpnZ0BRhhJc+btbbtnxaj+LdQFeh0V9/igiEPDiWE2fG+ZsXl0JEH+bjXKPJ3zcXqNyP4/F/NegVdZg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* border: 1px solid black; */
+        /* height: 100vh; */
+        background-color: #F2F4F7;
+    }
+
+    .heading {
+        font-size: 60px;
+        font-weight: bolder;
+    }
+
+    .text {
+        font-size: larger;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: bold;
+        margin-top: 1vh;
+    }
+
+    .left {
+        /* border: 1px solid black; */
+        width: 45vw;
+        /* height: 90vh; */
+        margin-top: 20vh;
+    }
+
+    .input {
+        padding: 2vh;
+        width: 20vw;
+        border-radius: 10px;
+        border: 1px solid #DDDFE2;
+        background-color: #F2F4F7;
+        outline: none;
+
+    }
+
+    .input::placeholder {
+        font-size: larger;
+    }
+
+    .right {
+        background-color: white;
+        padding: 1vw;
+        border-radius: 10px;
+        /* border: 1px solid black; */
+        margin-top: 10vh;
+        width: 45vw;
+        margin-left: 4vw;
+        box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.1), 5px 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .input1 {
+        width: 42vw;
+        margin-top: 2vh;
+    }
+
+    .birth {
+        font-size: large;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        margin-top: 2vh;
+        margin-left: 18vw;
+    }
+
+    .input:focus {
+        border: 1px solid blue;
+    }
+
+    select {
+        width: 13.8vw;
+        margin-right: 1vw;
+        border-radius: 5px;
+        padding: 10px;
+        padding: 1vh;
+    }
+
+    .select {
+        width: 44vw;
+        margin-right: 1vw;
+        border-radius: 5px;
+        padding: 10px;
+        padding: 1vh;
+    }
+
+    .final {
+        padding: 2vh;
+        font-size: larger;
+        background-color: #42B72A;
+        color: white;
+        font-weight: bolder;
+        padding-left: 19.7vw;
+        padding-right: 19.7vw;
+        border: 1px solid #42B72A;
+        border-radius: 10px;
+        margin-top: 2vh;
+    }
+    .text3{
+        font-size: x-large;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        margin-left: 17vw;
+        margin-top: 2vh;
+        background-color: white;
+     }
+     .more{
+        /* background-color: white; */
+        padding: 2vh;
+        border-radius: 10px;
+        color: black;
+        /* border: 1px solid #F2F4F7; */
+        background-color: #F2F4F7;
+        font-weight: bolder;
+        font-size: larger;
+        width: 10vw;
+        /* margin-left: vw; */
+        margin-top: 2vh;
+     }
+     .aaa{
+        background-color: white;
+     }
+     .icon{
+        color: blue;
+        /* z-index: 5; */
+        margin-right: 1vw;
+        font-size: larger;
+     }
+     .icon2{
+        margin-right: 1vw;
+     }
+     .text2{
+        font-size: larger;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        margin-left: 8vw;
+        margin-top: 4vh;  
+     }
+     .bottom{
+        display: flex;
+        margin-top: 20vh;
+     }
+     .signup{
+        margin-top: 1vh;
+        background-color: #F85606;
+        border: 1px solid #F85606;
+        border-radius: 10px;
+        margin-left: 2vw;
+        padding: 2vh;
+        color: white;
+     }
+     .sign{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: x-large;
+        color: white;
+        font-weight: bolder;
+        background-color: #F85606;
+        text-decoration: none;
+     }
+</style>
+
+<body>
+
+    <div class="left">
+        <h1 class="heading">QuickMart</h1>
+        <p style="margin-top: 5vh;" class="text">🎉 Shop Your Favorite Brands at Unbeatable Prices! 🛒</p>
+        <p class="text">Looking for the latest fashion, electronics, home essentials, or beauty products? Look no
+            further! QuickMart has everything you need and more.</p>
+            <div class="bottom">
+                <p class="text2">Already member? Login here</p>
+                <button class="signup"><a class="sign" href="login.html">Log In</a></button>
+           </div>
+    </div>
+    <div class="right">
+        <form action="hackathonhome.html">
+
+            <input class="input" type="text" placeholder="First Name" required>
+            <input class="input" type="text" placeholder="Last Name" required>
+            <input class="input1 input" type="text" placeholder="Phone Number or Email Address" required>
+            <input class="input1 input" type="password" placeholder="Password" required>
+            <p class="birth">Date of birth?</p>
+            <select name="" id="" required>
+                <option class="month">January</option>
+                <option class="month">February</option>
+                <option class="month">March</option>
+                <option class="month">April</option>
+                <option class="month">May</option>
+                <option class="month">June</option>
+                <option class="month">July</option>
+                <option class="month">August</option>
+                <option class="month">September</option>
+                <option class="month">October</option>
+                <option class="month">November</option>
+                <option class="month">December</option>
+            </select>
+            <select name="" id="" required>
+                <option class="date">1</option>
+                <option class="date">2</option>
+                <option class="date">3</option>
+                <option class="date">4</option>
+                <option class="date">5</option>
+                <option class="date">6</option>
+                <option class="date">7</option>
+                <option class="date">8</option>
+                <option class="date">9</option>
+                <option class="date">10</option>
+                <option class="date">11</option>
+                <option class="date">12</option>
+                <option class="date">14</option>
+                <option class="date">15</option>
+                <option class="date">16</option>
+                <option class="date">17</option>
+                <option class="date">18</option>
+                <option class="date">19</option>
+                <option class="date">20</option>
+                <option class="date">21</option>
+                <option class="date">22</option>
+                <option class="date">23</option>
+                <option class="date">24</option>
+                <option class="date">25</option>
+                <option class="date">26</option>
+                <option class="date">27</option>
+                <option class="date">28</option>
+                <option class="date">29</option>
+                <option class="date">30</option>
+                <option class="date">31</option>
+                <option class="date">32</option>
+            </select>
+            <select name="" id="" required>
+                <option class="year">2024</option>
+                <option class="year">2023</option>
+                <option class="year">2022</option>
+                <option class="year">2021</option>
+                <option class="year">2020</option>
+                <option class="year">2019</option>
+                <option class="year">2019</option>
+                <option class="year">2018</option>
+                <option class="year">2017</option>
+                <option class="year">2016</option>
+                <option class="year">2015</option>
+                <option class="year">2014</option>
+                <option class="year">2013</option>
+                <option class="year">2012</option>
+                <option class="year">2011</option>
+                <option class="year">2010</option>
+                <option class="year">2009</option>
+                <option class="year">2008</option>
+                <option class="year">2007</option>
+                <option class="year">2006</option>
+                <option class="year">2005</option>
+                <option class="year">2004</option>
+                <option class="year">2003</option>
+                <option class="year">2002</option>
+                <option class="year">2001</option>
+                <option class="year">2000</option>
+                <option class="year">1999</option>
+                <option class="year">1998</option>
+                <option class="year">1997</option>
+                <option class="year">1996</option>
+                <option class="year">1995</option>
+                <option class="year">1994</option>
+                <option class="year">1993</option>
+                <option class="year">1992</option>
+                <option class="year">1991</option>
+                <option class="year">1990</option>
+                <option class="year">1989</option>
+                <option class="year">1988</option>
+                <option class="year">1987</option>
+                <option class="year">1986</option>
+                <option class="year">1985</option>
+                <option class="year">1984</option>
+                <option class="year">1983</option>
+                <option class="year">1982</option>
+                <option class="year">1981</option>
+                <option class="year">1980</option>
+            </select>
+            <p class="birth">Gender?</p>
+            <select class="select" name="" id="" required>
+                <!-- <option>gender</option> -->
+                <option>Male</option>
+                <option>Female</option>
+                <option>Custom</option>
+                <option>Rather not say</option>
+            </select>
+            <button class="final">Sign Up</button>
+        </form>
+        <p class="text3">or, sign up with</p>
+        <div class="aaa">
+            <button style="margin-left: 8vw;" class="more"><i class="ri-facebook-circle-fill icon"></i>Facebook</button>
+            <button style="margin-left: 4vw;" class="more"><img class="icon2" src="google.png" alt="">Google</button>
+        </div>
+    </div>
+</body>
+
+</html>

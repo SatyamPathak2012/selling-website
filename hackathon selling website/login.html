@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <script src="https://kit.fontawesome.com/7f73b3338b.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css"
+        integrity="sha512-OQDNdI5rpnZ0BRhhJc+btbbtnxaj+LdQFeh0V9/igiEPDiWE2fG+ZsXl0JEH+bjXKPJ3zcXqNyP4/F/NegVdZg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    *{
+        background-color: #F2F4F7;
+    }
+    .heading{
+        font-size: 70px;
+        /* font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
+        font-weight: bolder;
+        /* margin-right: 10vw; */
+    }
+    .left{
+        width: 50%;
+        margin-top: 10vh;
+    }
+    .a{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .input{
+        padding: 2vh;
+        border-radius: 10px;
+        border: 1px solid #DDDFE2;
+        width: 30vw;
+        outline: none;
+    }
+    .pass{
+        margin-top: 2vh;
+    }
+    .input::placeholder{
+        font-size: larger;
+    }
+    .input:focus{
+        border: 1px solid blue;
+    }
+    .top{
+        background-color: white;
+        padding: 1vw;
+        width: 32vw;
+        margin-left: 5vw;
+        margin-top: 20vh;
+        border-radius: 10px;
+        box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.1), 5px 5px 15px rgba(0, 0, 0, 0.2);
+        height: 45vh;
+    }
+    .text2{
+        font-size: larger;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        margin-left: 8vw;
+        margin-top: 4vh;  
+     }
+     .bottom{
+        display: flex;
+     }
+     .signup{
+        margin-top: 1vh;
+        background-color: #42B72A;
+        border: 1px solid #42B72A;
+        border-radius: 10px;
+        margin-left: 2vw;
+        padding: 2vh;
+        color: white;
+     }
+     .sign{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: x-large;
+        color: white;
+        font-weight: bolder;
+        background-color: #42B72A;
+        text-decoration: none;
+     }
+     .login{
+        margin-top: 3vh;
+        background-color: #F85606;
+        border: 1px solid #F85606;
+        /* border-radius: 10px; */
+        /* margin-left: 2vw; */
+        padding: 2vh;
+        color: white;
+        /* width: 32vw; */
+     }
+     .log{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: x-large;
+        color: white;
+        font-weight: bolder;
+        background-color: #F85606;
+        text-decoration: none;
+        /* padding: 5vh 20vw; */
+        padding: 0 12.5vw;
+     }
+     .text3{
+        font-size: x-large;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        margin-left: 12vw;
+        margin-top: 2vh;
+        background-color: white;
+     }
+     .more{
+        /* background-color: white; */
+        padding: 2vh;
+        border-radius: 10px;
+        color: black;
+        /* border: 1px solid #F2F4F7; */
+        background-color: #F2F4F7;
+        font-weight: bolder;
+        font-size: larger;
+        width: 10vw;
+        margin-left: 3vw;
+     }
+     .aaa{
+        background-color: white;
+     }
+     .icon{
+        color: blue;
+        /* z-index: 5; */
+        margin-right: 1vw;
+        font-size: larger;
+     }
+     .icon2{
+        margin-right: 1vw;
+     }
+     .text{
+        font-size: x-large;
+        font-weight: bold;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        margin-left: 1vw;
+     }
+     form{
+        background-color: white;
+     }
+</style>
+<body>
+    <div class="a">
+        <div class="left">
+            <p class="heading">QuickMart</p>
+            <p class="text"> Login to be able to buy any products here. Please login.</p>
+        </div>
+        <div class="right">
+            <div class="top">
+               <form action="hackathon.html">
+                   <input class="input" type="text" placeholder="Email address or phone number" required>
+                   <input class="pass input" type="password" placeholder="Password"required>
+                   <button class="login"><a class="log" href="hackathonhome.html">Log In</a></button>
+                </form>
+                <p class="text3">or, login with</p>
+                <div class="aaa">
+                    <button class="more"><i class="ri-facebook-circle-fill icon"></i>Facebook</button>
+                    <button class="more"><img class="icon2" src="google.png" alt="">Google</button>
+                </div>
+            </div>
+            <div class="bottom">
+                 <p class="text2">New member? Register here</p>
+                 <button class="signup"><a class="sign" href="signup.html">Sign Up</a></button>
+            </div>
+        </div>
+       
+    </div>
+</body>
+</html>
